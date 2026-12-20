@@ -4,22 +4,18 @@ class Noslop < Formula
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/owayo/noslop/releases/download/v26.12.101/noslop-aarch64-apple-darwin.tar.gz"
-      sha256 "c653844221d387aae82ab19c12b3d6f4c6230d554dcbc0e49406e8a11f8f379f"
-    else
-      url "https://github.com/owayo/noslop/releases/download/v26.12.101/noslop-x86_64-apple-darwin.tar.gz"
-      sha256 "0b0e15d06fec286390bf1079ed33a4e96c84d48c0f4f71d3f0c90224a76cb69a"
-    end
+    url "https://github.com/owayo/noslop/releases/download/v26.12.102/noslop-26.12.102-aarch64-apple-darwin.tar.gz"
+    sha256 "5b3b3f08407dc674ba02faf7bc61b3c1cb1f932e3aa2d056f4827b2c8aa8555d"
+    depends_on arch: :arm64
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/noslop/releases/download/v26.12.101/noslop-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4e4e1be74ff6569319c817b554659d0082ea34f508e50abef9d380a809c6ecea"
+      url "https://github.com/owayo/noslop/releases/download/v26.12.102/noslop-26.12.102-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "453cd94b31c10719add80156b58f2bfebc2da4291be5e8dd13ab7d5318e1947f"
     else
-      url "https://github.com/owayo/noslop/releases/download/v26.12.101/noslop-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8dd6ff3ee51844bce23cb2f5101d2534eb874d5e238f36634900d0987547ab8b"
+      url "https://github.com/owayo/noslop/releases/download/v26.12.102/noslop-26.12.102-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d34eee47e39ae212f88851fc0abae1eb89c253b6756e566d13ee099cdc3e374e"
     end
   end
 
